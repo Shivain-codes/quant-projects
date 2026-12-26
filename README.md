@@ -4,6 +4,10 @@ A C++20 limit order book, price-time-priority matching engine, and market-data r
 
 The project focuses on correctness and measurement: integer-only prices, stable order iterators, bounds-checked binary parsing, randomized comparison against a reference model, sanitizer coverage, and latency benchmarks with explicit timer limitations.
 
+## Companion project
+
+`pcap-reassembly/` contains **wirelens**, a C++20 PCAP parser and TCP stream reassembler with out-of-order handling, retransmission trimming, and real-capture validation. It lives on the `project/pcap-reassembly` branch so the two projects can be evaluated independently.
+
 ## Features
 
 - Price-time-priority matching for limit orders
