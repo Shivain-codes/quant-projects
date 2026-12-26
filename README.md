@@ -2,7 +2,7 @@
 
 A C++20 PCAP parser and TCP stream reassembly engine. It reads classic capture files, parses Ethernet, VLAN, IPv4, TCP, and UDP, and reconstructs bidirectional TCP payload streams from sequence numbers.
 
-The project is a companion to the order-book and ITCH replay work in this repository. It focuses on a different part of market-data infrastructure: capture processing, network protocols, out-of-order data, and bounded memory use.
+The project focuses on capture processing, network protocols, out-of-order data, and bounded memory use.
 
 ## Features
 
@@ -28,16 +28,6 @@ From this directory:
 cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
 cmake --build build
 ctest --test-dir build --output-on-failure
-```
-
-From the repository root:
-
-```bash
-cmake -S pcap-reassembly -B pcap-reassembly/build \
-  -G Ninja \
-  -DCMAKE_BUILD_TYPE=Release
-cmake --build pcap-reassembly/build
-ctest --test-dir pcap-reassembly/build --output-on-failure
 ```
 
 Sanitizer build:

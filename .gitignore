@@ -1,0 +1,8 @@
+build*/
+cmake-build-*/
+.cache/
+.DS_Store
+*.log
+compile_commands.json
+__pycache__/
+*.py[cod]
