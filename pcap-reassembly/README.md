@@ -206,7 +206,3 @@ CTest has 23 checks: 22 GoogleTest cases plus the benchmark smoke test. Coverage
 - TCP timestamps, SACK, and window scaling are not interpreted
 - Streams larger than 4 GiB need sequence-space handling beyond the current relative-offset model
 - Payload capture is disabled unless `--output-dir` is used
-
-## Resume wording
-
-> Built a C++20 PCAP parser and TCP stream reassembler with sequence-wrap handling, retransmission trimming, and bounded out-of-order buffering; passed 23 tests under ASan/UBSan and validated seven real Wireshark captures, including byte-for-byte HTTP payload verification.
